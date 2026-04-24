@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Car Detailing | Cuidado Profesional para tu Auto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>✨ Elite Car Detailing ✨</h1>
+    <p>Hacemos que tu auto luzca como nuevo, otra vez.</p>
+</header>
+
+<!-- NAVBAR CON FLEXBOX: logo + menú distribuidos equitativamente -->
+<nav class="navbar">
+    <div class="logo">🚗 EliteCar</div>
+    <div class="nav-links">
+        <a href="#">Inicio</a>
+        <a href="#">Servicios</a>
+        <a href="#">Paquetes</a>
+        <a href="#">Contacto</a>
+    </div>
+</nav>
+
+<main class="container">
+    <!-- Contenido principal y aside (sidebar) -->
+    <div class="main-content">
+        <section>
+            <h2>🚗 ¿Qué es el Car Detailing?</h2>
+            <p>No es solo un lavado. El detailing es un proceso minucioso de limpieza interior, exterior y restauración de superficies para devolverle a tu vehículo su brillo original.</p>
+        </section>
+
+        <section class="box-model-demo">
+            <h2>🔥 PROMOCIÓN ESPECIAL: Detallado Premium</h2>
+            <div class="highlight-text">
+                Incluye: Lavado de motor, limpieza de tapicería, pulido de faros, encerado cerámico y aroma premium.
+            </div>
+            <p>📅 Válido solo este mes. Reserva con anticipación y obtén un 15% de descuento.</p>
+        </section>
+
+        <!-- SECCIÓN DE SERVICIOS CON FLEX-WRAP (cuadrícula flexible) -->
+        <section>
+            <h2>✨ Nuestros Servicios Premium</h2>
+            <div class="servicios-grid">
+                <div class="servicio-card">🧼 Lavado de motor a vapor</div>
+                <div class="servicio-card">🪑 Limpieza profunda de tapicería</div>
+                <div class="servicio-card">🔆 Pulido y restauración de pintura</div>
+                <div class="servicio-card">💎 Revestimiento cerámico</div>
+                <div class="servicio-card">🛡️ Protección de pintura</div>
+                <div class="servicio-card">✨ Limpieza de faros</div>
+            </div>
+        </section>
+
+        <!-- FORMULARIO RESPONSIVE -->
+        <section>
+            <h2>📋 Solicita tu cotización</h2>
+            <form class="formulario-cotizacion">
+                <input type="text" placeholder="Tu nombre" required>
+                <input type="email" placeholder="Tu correo electrónico" required>
+                <input type="tel" placeholder="Tu teléfono">
+                <select>
+                    <option>Selecciona un servicio</option>
+                    <option>Detallado Básico</option>
+                    <option>Detallado Premium</option>
+                    <option>Revestimiento Cerámico</option>
+                </select>
+                <button type="submit">Enviar solicitud</button>
+            </form>
+        </section>
+    </div>
+
+    <!-- ASIDE (sidebar) - Este cambiará con la media query -->
+    <aside class="sidebar">
+        <h3>📢 Horario de atención</h3>
+        <p>Lun a Vie: 9:00 - 19:00</p>
+        <p>Sábados: 10:00 - 15:00</p>
+        <hr>
+        <h3>📍 Ubicación</h3>
+        <p>Av. Los Pioneros 1234, Santiago</p>
+        <h3>⭐ Calificación</h3>
+        <p>★★★★★ 4.9/5 (128 reseñas)</p>
+    </aside>
+</main>
+
+<footer>
+    <p>© 2025 Elite Car Detailing - Cuidado profesional para tu vehículo</p>
+    <p>📞 +56 9 1234 5678 | ✉️ contacto@elitecar.cl</p>
+</footer>
+
+</body>
+</html>

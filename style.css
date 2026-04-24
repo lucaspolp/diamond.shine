@@ -1,0 +1,335 @@
+/* Variables CSS (opcional) */
+:root {
+    --primary-color: #f5b042;
+    --dark-bg: #0a0f1a;
+    --card-bg: #151e2c;
+    --text-light: #eaeef2;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+    background-color: #0a0f1a;
+    color: #eaeef2;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #0f0c29, #1a1a3e, #24243e);
+    text-align: center;
+    padding: 2.5rem 1rem;
+    border-bottom: 4px solid #f5b042;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    color: #f5b042;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+header p {
+    font-size: 1.2rem;
+    margin-top: 0.8rem;
+    color: #ddd;
+}
+
+/* ========== NAVBAR CON FLEXBOX ========== */
+.navbar {
+    background-color: #11131f;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #f5b042;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #f5b042;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: #f5b042;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    border-radius: 30px;
+}
+
+.nav-links a:hover {
+    background-color: #f5b042;
+    color: #0a0f1a;
+    transform: scale(1.05);
+}
+
+/* ========== LAYOUT PRINCIPAL CON ASIDE ========== */
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+.main-content {
+    flex: 3;
+}
+
+.sidebar {
+    background-color: #1a1f2e;
+    padding: 1.5rem;
+    border-radius: 20px;
+    border-left: 4px solid #f5b042;
+    margin-top: 1rem;
+}
+
+.sidebar h3 {
+    color: #f5b042;
+    margin: 1rem 0 0.5rem 0;
+}
+
+.sidebar h3:first-child {
+    margin-top: 0;
+}
+
+.sidebar hr {
+    margin: 1rem 0;
+    border-color: #f5b04233;
+}
+
+/* Layout escritorio: main-content y sidebar en fila */
+.container {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+}
+
+.main-content {
+    flex: 3;
+}
+
+.sidebar {
+    flex: 1;
+}
+
+/* ========== SECCIONES ========== */
+section {
+    background-color: #151e2c;
+    margin-bottom: 2rem;
+    padding: 1.5rem 2rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: transform 0.2s;
+}
+
+section:hover {
+    transform: translateY(-3px);
+}
+
+section h2 {
+    color: #f5b042;
+    border-left: 5px solid #f5b042;
+    padding-left: 1rem;
+    font-size: 1.9rem;
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+/* ========== GRID DE SERVICIOS CON FLEX-WRAP ========== */
+.servicios-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+.servicio-card {
+    background: linear-gradient(135deg, #1e2a3a, #16202e);
+    padding: 1.5rem;
+    border-radius: 15px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border: 1px solid #f5b04233;
+    transition: all 0.3s ease;
+    flex: 1 1 calc(33.333% - 1.5rem);
+    min-width: 180px;
+}
+
+.servicio-card:hover {
+    border-color: #f5b042;
+    transform: scale(1.02);
+    background: #1e2a3a;
+}
+
+/* ========== BOX MODEL DEMO ========== */
+.box-model-demo {
+    background-color: #1e2a3a;
+    padding: 2rem;
+    border: 3px solid #f5b042;
+    border-radius: 20px;
+    margin: 2.5rem 0;
+}
+
+.box-model-demo .highlight-text {
+    background-color: #f5b04222;
+    color: #ffdd99;
+    font-weight: bold;
+    padding: 1rem;
+    border-radius: 12px;
+    margin: 1rem 0;
+    font-size: 1.2rem;
+    border-left: 4px solid #f5b042;
+}
+
+/* ========== FORMULARIO RESPONSIVE ========== */
+.formulario-cotizacion {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.formulario-cotizacion input,
+.formulario-cotizacion select,
+.formulario-cotizacion button {
+    padding: 0.8rem;
+    border-radius: 10px;
+    border: none;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+.formulario-cotizacion input,
+.formulario-cotizacion select {
+    background-color: #0a0f1a;
+    color: #eaeef2;
+    border: 1px solid #f5b04266;
+    outline: none;
+    transition: border 0.3s;
+}
+
+.formulario-cotizacion input:focus,
+.formulario-cotizacion select:focus {
+    border-color: #f5b042;
+}
+
+.formulario-cotizacion button {
+    background-color: #f5b042;
+    color: #0a0f1a;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.formulario-cotizacion button:hover {
+    background-color: #e09d2e;
+    transform: scale(1.02);
+}
+
+footer {
+    background-color: #0b0e16;
+    text-align: center;
+    padding: 1.8rem;
+    margin-top: 3rem;
+    border-top: 1px solid #f5b042;
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+footer p {
+    margin: 0.3rem 0;
+}
+
+/* ========== MEDIA QUERY PRINCIPAL EN 768px ========== */
+@media (max-width: 768px) {
+    /* Cambio de fondo de la página */
+    body {
+        background-color: #0c0f17;
+    }
+    
+    /* Sidebar cambia: pasa a tener fondo diferente y se ubica debajo */
+    .sidebar {
+        background-color: #0f1320;
+        border-left: none;
+        border-top: 4px solid #f5b042;
+        margin-top: 1rem;
+        order: 2;
+    }
+    
+    /* La disposición cambia a columna */
+    .container {
+        flex-direction: column;
+    }
+    
+    /* Los servicios ahora muestran 1 por fila en móvil */
+    .servicio-card {
+        flex: 1 1 100%;
+    }
+    
+    /* Navbar en columna para móvil (opcional, mejora experiencia) */
+    .navbar {
+        flex-direction: column;
+        gap: 0.8rem;
+        text-align: center;
+    }
+    
+    .nav-links {
+        justify-content: center;
+    }
+    
+    section h2 {
+        font-size: 1.5rem;
+    }
+    
+    .box-model-demo {
+        padding: 1.2rem;
+        margin: 1.5rem 0;
+    }
+    
+    header h1 {
+        font-size: 1.8rem;
+    }
+    
+    /* Inputs del formulario ocupan 100% en móvil (Modelo de Caja aplicado) */
+    .formulario-cotizacion input,
+    .formulario-cotizacion select,
+    .formulario-cotizacion button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/* Media query adicional para pantallas muy pequeñas (opcional) */
+@media (max-width: 480px) {
+    .nav-links a {
+        font-size: 0.9rem;
+        padding: 0.4rem 0.8rem;
+    }
+    
+    .logo {
+        font-size: 1.2rem;
+    }
+    
+    section {
+        padding: 1rem;
+    }
+}
